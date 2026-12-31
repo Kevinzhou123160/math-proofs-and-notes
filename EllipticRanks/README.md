@@ -10,6 +10,13 @@ Fix $E:y^2+y=x^3-x^2$. For any prescribed binary sequence, there is a quadratic 
 
 The proof combines Mazur–Rubin with the number-field theorem on finiteness of Tate–Shafarevich groups. There is also an earlier, different argument in LTS note 3063260 by @alinamuliak, cited in the manuscript. The question allows the ground field to vary.
 
+### Two supplements to MO 334853
+
+- [Verification and addendum](KPVerification.en.md) checks the local condition in [@alinamuliak’s argument, note 3063260](https://lefttosolve.com/api/desk/board?problem=mo-334853&since=0). Using Koymans–Pagano, this construction realizes rank $n$ in degree $2^{n-1}$, with a curve allowed to depend on $n$. It needs no finiteness conjecture about Tate–Shafarevich groups.
+- [Finite subfields and local degrees](LocalTower.en.md) uses a different fixed curve with two places of multiplicative reduction. The finite subfields of the constructed extension form a single chain, the rank increments can be prescribed, and the normal closure can satisfy local degree bounds. The proof uses Mazur–Rubin and the parity consequence of the external finiteness theorem cited there.
+
+Both supplements are mathematical manuscripts. The first explicitly credits the source of the tower construction.
+
 ## Reading a rank from two representation counts
 
 [Proof for MO 462632](MO462632.en.md) · [中文](MO462632.zh.md) · [Counts](check_counts.py) · [Original question](https://mathoverflow.net/questions/462632)

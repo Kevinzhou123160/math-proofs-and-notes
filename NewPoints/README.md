@@ -32,6 +32,11 @@ The proof uses a height bound on a space that remembers only some of the roots. 
 - [Leading constants](HeightCount.md) and the [error bounds](HeightError.md) give an unconditional count of defining irreducible forms over number fields, allowing $S$-units. Under (V) the number of quartic fields over $\mathbb Q$ with an exceptional unit of height at most $H$ is $4H^8+O_\epsilon(H^{7+\epsilon})$.
 - [Exact cubic count](CubicHeights.md) uses the Lu and Okazaki–Hoshi classifications, independently of (V). For **integer** $H\ge14$ the answer is exactly $2H^3-9$. [The calculator](cubic_count.py) works with rational cutoffs. Run `python cubic_count.py 14` for the first integer at which this last formula applies, or `python cubic_count.py --check` to compare with an enumeration of polynomials.
 
+## Further results under the height inequality (V)
+
+- [Equal degree and number of punctures](Endpoint.md) bounds the number of fields with inequivalent integral generators in this case. For exceptional units in cubic fields the error count by discriminant is $O_\epsilon(X^{1/5+\epsilon})$.
+- [Marked projective lines](MarkedHeight.md) gives leading constants by height for $d\ge t+1$. The formulas allow nonsplit punctures and local integral models. The [finite checks](check_marked.py) include the 100 sign and residue cases behind the quartic example with constant $98/25$.
+
 ## Scope, sources and checks
 
 The questions about new points are [Khawaja–Siksek, Conjectures 2 and 3](https://arxiv.org/pdf/2511.15635#page=2). We treat the families specified above. For a general prescribed permutation group our upper bound needs a separate lower estimate for the size of the family to imply density zero. The group and local specifications in the original definition of a family matter. We make no claim to all such cases.
