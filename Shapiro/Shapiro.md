@@ -2,6 +2,8 @@
 
 Kevinzhou123160 · 31 December 2026
 
+[Lean proof of both asymptotics](Lean/BalBhatnagar.lean) · [External dependencies and replay](Lean/README.md) · [Axiom report](Lean/full-verified.txt)
+
 **Abstract**
 
 Let $H(n)$ count the iterations of Euler's totient function required to

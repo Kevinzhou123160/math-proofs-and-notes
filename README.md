@@ -6,7 +6,7 @@ Each entry links to a mathematical argument. The accompanying notes distinguish 
 
 | Topic | Main result | Materials |
 | --- | --- | --- |
-| [Totient height](Shapiro/) | Strict interior bounds for the normal-order constant. The two Bal–Bhatnagar asymptotics follow with one common parameter. | [Paper](Shapiro/Shapiro.pdf) · [English](Shapiro/Shapiro.md) · [中文](Shapiro/Shapiro.zh.md) · [Lean](Shapiro/Lean/) |
+| [Totient height](Shapiro/) | Strict interior bounds for the normal-order constant. The two Bal–Bhatnagar asymptotics follow with one common parameter. | [Paper](Shapiro/Shapiro.pdf) · [English](Shapiro/Shapiro.md) · [中文](Shapiro/Shapiro.zh.md) · [Lean theorem](Shapiro/Lean/BalBhatnagar.lean) · [Replay](Shapiro/Lean/) |
 | [Distinct subset products](SubsetProducts/) | The third term has order $\pi(N^{1/3})$ uniformly from squarefree to unrestricted sets. | [Uniform proof](SubsetProducts/PrimeProducts.md) · [Construction](SubsetProducts/EightPrime.md) · [Short relations](SubsetProducts/Length.md) |
 | [Unitary totient iteration](Unitary/) | A subpower upper bound for the iteration count suggested by Erdős and Subbarao, uniform over a class of multiplicative functions. | [Paper](Unitary/Unitary.pdf) · [English](Unitary/Unitary.md) · [中文](Unitary/Unitary.zh.md) · [Checks](Unitary/check_records.py) |
 | [Elliptic curve ranks](EllipticRanks/) | Prescribed rank increments in quadratic towers and an exact criterion for a prime twist family. | [MO 334853](EllipticRanks/MO334853.en.md) · [MO 462632](EllipticRanks/MO462632.en.md) · [中文](EllipticRanks/MO462632.zh.md) |

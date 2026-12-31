@@ -24,6 +24,6 @@ This proves the two asymptotics of [Bal and Bhatnagar, Conjectures 1 and 2](http
 
 ## Verification
 
-The paper gives the mathematical proof. [The Lean files](Lean/) check both elementary weight bounds, exclusion of the endpoints, the prime number theorem used here and the deduction of the two limits from the precise Plasma AI theorem. See the [verification record](Lean/verified.txt) and [dependency description](Lean/README.md). The additional growth results in Section 4 are paper proofs.
+[BalBhatnagar.lean](Lean/BalBhatnagar.lean) proves the exact existence statement in an external Lean project, importing the quantitative normal-order theorem from Plasma AI. The [full replay log](Lean/full-verified.txt) includes the axiom reports for the imported result and the final theorem. See the [reproduction instructions and attribution](Lean/README.md). The additional growth results in Section 4 are paper proofs.
 
 Run `python verify.py` from this directory to check the finite rational inequalities in the paper and in the [alternative upper estimate](Upper.md). The script uses the Python standard library. OpenAI Codex contributed to the mathematical arguments, text and verification files.

@@ -6,6 +6,12 @@ from tempfile import TemporaryDirectory
 import os
 import subprocess
 import shutil
+import argparse
+
+options = argparse.ArgumentParser(description="Check totient height proofs")
+options.add_argument("--full", action="store_true",
+                     help="Require the upstream Solution module and verify the LTS theorem")
+args = options.parse_args()
 
 here = Path(__file__).resolve().parent
 env = os.environ.copy()
@@ -21,8 +27,10 @@ if "4.35.0-rc3" not in version:
 paths = [str(Path(p).resolve()) for p in env.get("LEAN_PATH", "").split(os.pathsep) if p]
 targets = [
     "WeightBase", "Bounds", "Smooth", "Moment", "Upper", "Exceptional",
-    "Endpoints", "Dilation", "Variance", "Bridge", "Alpha", "PNT435", "FromRate",
+    "Endpoints", "Dilation", "Variance", "Bridge", "Alpha", "PNT435", "FromRate", "Stronger",
 ]
+if args.full:
+    targets.append("BalBhatnagar")
 with TemporaryDirectory(prefix="shapiro-") as tmp:
     env["LEAN_PATH"] = os.pathsep.join([tmp] + paths)
     for name in targets:
@@ -35,6 +43,12 @@ with TemporaryDirectory(prefix="shapiro-") as tmp:
         )
         print(result.stdout, end="", flush=True)
         result.check_returncode()
+        if name == "BalBhatnagar":
+            standard = "[propext, Classical.choice, Quot.sound]"
+            for theorem in ["Erdos408.normal_order_rate", "OMA.S_arxiv_1903_09619.main"]:
+                line = f"'{theorem}' depends on axioms: {standard}"
+                if line not in result.stdout.splitlines():
+                    raise SystemExit("Missing or unexpected axiom report for " + theorem)
         for line in result.stdout.splitlines():
             if "depends on axioms:" in line and not line.endswith(
                 "[propext, Classical.choice, Quot.sound]"

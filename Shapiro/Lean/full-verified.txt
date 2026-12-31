@@ -1,0 +1,48 @@
+Independent output directory, 31 December 2026.
+Compiler, module order, axiom reports and exit message from replay.py --full.
+Deprecation and linter warnings omitted.
+Plasma AI erdos-408: 4ea44bf911f8668aec10ec25c4b309e8ed476666
+Mathlib: c55e6e786f49471c72fbddbec5415808896aec1e
+
+Lean (version 4.35.0-rc3, x86_64-w64-windows-gnu, commit 470d5ce1400764999581fd26d5d72b00d990b0f4, Release)
+Checking WeightBase
+Checking Bounds
+Checking Smooth
+Checking Moment
+Checking Upper
+'BB.upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Exceptional
+Checking Endpoints
+'BB.density_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BB.endpoint_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Dilation
+Checking Variance
+Checking Bridge
+Checking Alpha
+'BB.alpha_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BB.strict_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PNT435
+'BB.pnt' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FromRate
+'BB.W_lt_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BB.upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BB.endpoint_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BB.density_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BB.height_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BB.alpha_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BB.strict_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BB.average_interval_of_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BB.height_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BB.average_of_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BB.pnt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_arxiv_1903_09619.from_normal_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Stronger
+'BB.common_parameter_of_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BB.unique_of_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking BalBhatnagar
+'Erdos408.normal_order_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BB.W_lt_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BB.pnt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BB.average_of_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_arxiv_1903_09619.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replay succeeded.
