@@ -26,6 +26,12 @@ The comparison by discriminant determines a growth exponent. We do not determine
 
 The proof uses a height bound on a space that remembers only some of the roots. The cost of retaining these roots can be measured by how often an inertia permutation moves the chosen ordered list. On the punctured line the boundary values constrain the variation of the roots. Averaging over bases of the resulting tangent space gives the sharp exponent. In the lower bound, varying the boundary values over a lattice of units produces the logarithmic factor.
 
+## Generator multiplicity and leading constants
+
+- [One orbit of exceptional units](Rigidity.md) shows that, for fixed $d\ge4$, all but a power-saving proportion of the fields under consideration have exactly six new exceptional units. The $S$-Lenstra constant in those fields equals the larger of three and the base-field constant. The proof combines a simultaneous count of pairs with a differential identity. It uses (V).
+- [Leading constants](HeightCount.md) and the [error bounds](HeightError.md) give an unconditional count of defining irreducible forms over number fields, allowing $S$-units. Under (V) the number of quartic fields over $\mathbb Q$ with an exceptional unit of height at most $H$ is $4H^8+O_\epsilon(H^{7+\epsilon})$.
+- [Exact cubic count](CubicHeights.md) uses the Lu and Okazaki–Hoshi classifications, independently of (V). For **integer** $H\ge14$ the answer is exactly $2H^3-9$. [The calculator](cubic_count.py) works with rational cutoffs. Run `python cubic_count.py 14` for the first integer at which this last formula applies, or `python cubic_count.py --check` to compare with an enumeration of polynomials.
+
 ## Scope, sources and checks
 
 The questions about new points are [Khawaja–Siksek, Conjectures 2 and 3](https://arxiv.org/pdf/2511.15635#page=2). We treat the families specified above. For a general prescribed permutation group our upper bound needs a separate lower estimate for the size of the family to imply density zero. The group and local specifications in the original definition of a family matter. We make no claim to all such cases.
@@ -41,3 +47,5 @@ Run `python check_labels.py` and `python check_bases.py` with Python 3.10 or lat
 [下界与高度计数](Lower.md) 不需要 Vojta 不等式。以有理数域为底域时，按生成元高度 $H$ 计数的双边数量级为 $H^{d(d-2)}$。换成一般数域和 $S$-单位，边界的单位秩会贡献可明确写出的对数因子。
 
 这套方法还适用于高亏格曲线和一般双曲开曲线。任意给定伽罗瓦群的情形仍需要足够强的数域总数下界。
+
+按生成元的最小绝对高度计数，普通单位的[三次数域总数](CubicHeights.md)在整数 $H\ge14$ 时恰为 $2H^3-9$，依据已有的三次域分类。四次域的相应主项为 $4H^8$，这一结果使用了 (V)。计算常数时要同时考虑六种分式线性变换，因为它们不一定保持高度。
